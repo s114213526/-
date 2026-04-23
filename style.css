@@ -1,0 +1,217 @@
+/* 基礎設定 */
+html {
+    scroll-behavior: smooth; /* 讓點擊導覽列後有平滑滾動效果 */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.8;
+    margin: 0;
+    padding-top: 70px; /* 為固定導覽列預留空間 */
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- 導覽列樣式 --- */
+.navbar {
+    background-color: rgba(30, 60, 114, 0.95);
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    backdrop-filter: blur(5px);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+
+.nav-links a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* 區塊大標題 */
+.section-main-title {
+    text-align: center;
+    color: #1e3c72;
+    margin: 40px 0 30px 0;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 標頭 */
+.hero {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    margin-bottom: 40px;
+}
+
+/* 分析區塊 */
+.analysis-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 80px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.text-content {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.text-content h2 {
+    color: #2a5298;
+    border-left: 5px solid #2a5298;
+    padding-left: 15px;
+}
+
+/* 圖例設定 */
+.custom-legend {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.color-box {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    border-radius: 3px;
+    border: 1px solid #ddd;
+}
+
+/* 各度量顏色設定 */
+.color-female { background-color: #ff9fb4; } /* 女生粉紅 */
+.color-male { background-color: #5681ab; }   /* 男生深藍 */
+
+/* 全國教育程度顏色 (依據舊圓餅圖) */
+.edu-elem { background-color: #ffc0cb; }     /* 國小 */
+.edu-jh { background-color: #f48fb1; }       /* 國中 */
+.edu-sh { background-color: #ce93d8; }       /* 高中 */
+.edu-college { background-color: #b39ddb; }  /* 專科 */
+.edu-uni { background-color: #7986cb; }      /* 大學 */
+.edu-grad { background-color: #8d6e63; }     /* 研究所 */
+
+/* GIF 圓餅圖顏色 (依據 image_3.png 顏色設定) */
+.gif-uni { background-color: #1f77b4; } /* 大學 (深藍) */
+.gif-grad { background-color: #e31a1c; } /* 研究所 (紅) */
+.gif-sh { background-color: #cab2d6; } /* 高中 (淺紫) */
+.gif-college { background-color: #6a3d9a; } /* 專科 (紫) */
+
+/* 漸層長方塊 (地圖專用) */
+.gradient-box { width: 60px; background: linear-gradient(to right, #5b84b1, #d9534f); border: none; }
+
+/* 圖片容器 */
+.image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block; /* 確保圖片正確佔位 */
+}
+
+/* 佔位盒樣式 (環境分析用) */
+.placeholder-box {
+    text-align: center;
+    padding: 100px 20px;
+    background: #e9ecef;
+    border: 2px dashed #adb5bd;
+    border-radius: 12px;
+    color: #6c757d;
+}
+
+/* 02. 高學歷失業狀況分析圖 (堆疊長條圖) */
+.bar-grad { background-color: #d32f2f; }    /* 研究所 (紅) */
+.bar-uni { background-color: #1f77b4; }     /* 大學 (藍) */
+.bar-college { background-color: #9467bd; } /* 專科 (紫) */
+.bar-sh { background-color: #bcaaa4; }      /* 高中 (灰褐) */
+
+/* 03. 教育密度與高學歷就業佔比對照圖 (水平長條圖) */
+/* 建立淺藍過渡到白，再到深紅的漸層色塊 */
+.gradient-emp {
+    width: 120px; /* 漸層條拉長一點比較清楚 */
+    background: linear-gradient(to right, #87b0c9, #ffffff, #b91d22); 
+    border: 1px solid #ccc; /* 加個灰框讓白色部分清楚顯現 */
+}
+
+
+/* 01. 區域圖年份顏色 (粉紫色系) */
+.area-109 { background-color: #fcecf4; border: 1px solid #e0c0d0; } 
+.area-110 { background-color: #f3d6e6; }
+.area-111 { background-color: #e3bad3; }
+.area-112 { background-color: #cda0c0; }
+.area-113 { background-color: #aa86a6; }
+
+/* 02. 散佈圖年份顏色 */
+.sc-109 { background-color: #1f77b4; } /* 藍色 */
+.sc-110 { background-color: #bcbd22; } /* 黃綠色 */
+.sc-111 { background-color: #6a5a72; } /* 深紫色 */
+.sc-112 { background-color: #fc8d9c; } /* 粉紅色 */
+.sc-113 { background-color: #fdae61; } /* 橘黃色 */
+
+/* 03. 氣泡圖圖例 (模擬氣泡外觀) */
+.bubble-box {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    border-radius: 50%; /* 變成圓形 */
+    border: 2px solid #888;
+    background-color: transparent;
+}
+
+.divider { border: 0; height: 1px; background: #ddd; margin: 60px 0; }
+
+footer { text-align: center; padding: 40px; color: #888; background: #fff; margin-top: 60px; }

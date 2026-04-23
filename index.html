@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台灣失業率深度分析報告</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">數據分析面板</div>
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#geo-analysis">地理分析</a></li>
+                <li><a href="#bar-analysis">長條分析</a></li>
+                <li><a href="#env-analysis">環境分析</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container">
+            <h1>台灣失業率多維度關聯分析</h1>
+            <p>藉由圖表的使用，觀察台灣的失業率與其他因素的關聯性</p>
+            <p>(教育程度、各地區大專院校及公司登記數量)</p>
+            
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div id="geo-analysis" class="page-section">
+            <h1 class="section-main-title">Geographic Analysis | 地理分析</h1>
+            
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>01. 民國113全台失業人數地理分佈熱度</h2>
+                    <p>利用地理資訊系統（GIS）呈現全台各地的失業人數。顏色深淺直接反應了該地區失業人口的密集程度。</p>
+                </div>
+                <div class="custom-legend map-legend">
+                    <span class="legend-item"><span class="color-box gradient-box"></span>顏色越偏紅（深），失業人數越高</span>
+                </div>
+                <div class="image-container">
+                    <img src="全台各地區失業人數分佈圖.png" alt="全台各地區失業人數分佈圖">
+                </div>
+            </section>
+
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>02. 就業人口教育程度結構分析 (全國)</h2>
+                    <p>此分析旨在呈現民國109~113年全國勞動市場中，不同學歷背景的人口佔比，進一步探討教育供給與市場需求的關聯。</p>
+                </div>
+                <div class="custom-legend pie-legend">
+                    <span class="legend-item"><span class="color-box edu-elem"></span>國小</span>
+                    <span class="legend-item"><span class="color-box edu-jh"></span>國中</span>
+                    <span class="legend-item"><span class="color-box edu-sh"></span>高中</span>
+                    <span class="legend-item"><span class="color-box edu-college"></span>專科</span>
+                    <span class="legend-item"><span class="color-box edu-uni"></span>大學</span>
+                    <span class="legend-item"><span class="color-box edu-grad"></span>研究所</span>
+                </div>
+                <div class="image-container">
+                    <img src="全國就業人口教育程度比例圖.png" alt="全國就業人口教育程度比例圖">
+                </div>
+            </section>
+
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>03. 失業人口教育程度分縣市比例分佈 (動態)</h2>
+                    <p>此動態 GIF 圖展示了民國109年到民國113年全台各縣市失業人口的教育程度比例。透過地圖上的圓餅圖，我們可以觀察不同地區的高風險學歷。地圖上較大的圓餅代表該縣市總失業人數較高。</p>
+                    <p><strong>圖表分析：</strong> 雖然大學學歷通常與較高的就業力相關，但從數據中可以觀察到，在部分縣市中，具備大學學歷的失業人數佔比較高。這可能反映了產業結構的不匹配或都會區高學歷人口集中。這張動態圖表有助於我們更細緻地分析不同學歷在特定地區面臨的就業風險。</p>
+                </div>
+                <div class="custom-legend gif-legend">
+                    <span class="legend-item"><span class="color-box gif-uni"></span>大學學歷 (千人)</span>
+                    <span class="legend-item"><span class="color-box gif-grad"></span>研究所以上學歷 (千人)</span>
+                    <span class="legend-item"><span class="color-box gif-sh"></span>高中學歷 (千人)</span>
+                    <span class="legend-item"><span class="color-box gif-college"></span>專科學歷 (千人)</span>
+                </div>
+                <div class="image-container">
+                    <img src="失業人口的教育程度比例分佈圖.gif" alt="失業人口教育程度分縣市比例分佈 (動態GIF)">
+                </div>
+            </section>
+        </div>
+
+        <hr class="divider">
+
+        <div id="bar-analysis" class="page-section">
+            <h1 class="section-main-title">Bar Analysis | 長條分析</h1>
+            
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>01. 近年失業率趨勢與性別差異</h2>
+                    <p>分析民國 109 年至 113 年間，男女性別在失業率上的變化。透過長條圖對比，觀察勞動力市場在性別分布上的消長情形。</p>
+                </div>
+                <div class="custom-legend bar-legend">
+                    <span class="legend-item"><span class="color-box color-female"></span>女</span>
+                    <span class="legend-item"><span class="color-box color-male"></span>男</span>
+                </div>
+                <div class="image-container">
+                    <img src="失業率之男女比例分析.png" alt="失業率之男女比例分析">
+                </div>
+            </section>
+
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>02. 各縣市高學歷失業結構分析</h2>
+                    <p>本圖表採用 100% 堆疊長條圖，呈現各縣市失業人口的教育程度結構。不考量絕對人數，而是觀察「比例」。</p>
+                    <p><strong>圖表分析：</strong>在臺北市與新竹市，大學與研究所以上學歷的失業者佔比極高（近 80%），這反映了都會區與科技重鎮的勞動力市場已高度「高學歷化」。同時也暗示了高階人才在特定都會區高度集中，可能面臨更激烈的求職競爭或結構性失業（學歷通膨）。</p>
+                </div>
+                <div class="custom-legend stack-bar-legend">
+                    <span class="legend-item"><span class="color-box bar-grad"></span>研究所以上學歷</span>
+                    <span class="legend-item"><span class="color-box bar-uni"></span>大學學歷</span>
+                    <span class="legend-item"><span class="color-box bar-college"></span>專科學歷</span>
+                    <span class="legend-item"><span class="color-box bar-sh"></span>高中學歷</span>
+                </div>
+                <div class="image-container">
+                    <img src="高學歷失業狀況分析圖改.png" alt="109-113高學歷失業狀況分析圖">
+                </div>
+            </section>
+
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>03. 縣市教育密度與高學歷就業佔比</h2>
+                    <p>此水平長條圖結合了兩個維度：長度代表「平均教育密度」（每萬人擁有大學數），顏色深淺代表「就業高學歷佔比」。這能看出各地「教育資源供給」與「勞動成果留存」的關聯。</p>
+                    <p><strong>圖表分析：</strong>圖表顯示了某些縣市雖然教育密度高（長條長），但就業高學歷佔比卻偏低（顏色偏藍），這代表當地培養的人才可能外流，或者當地的職缺無法消化這些高學歷人口。相反地，紅色區塊（如台北、新竹）則是屬於「高教育、高吸納」的發展良好區域。</p>
+                </div>
+                <div class="custom-legend horizontal-bar-legend">
+                    <span class="legend-item"><span class="color-box gradient-emp"></span>就業高學歷佔比：深藍 (低, 24.35%) ➔ 紅色 (高, 68.68%)</span>
+                </div>
+                <div class="image-container">
+                    <img src="教育密度與高學歷就業佔比對照圖改.png" alt="教育密度與高學歷就業佔比對照圖">
+                </div>
+            </section>
+        </div>
+
+        <hr class="divider">
+
+        
+
+        <div id="env-analysis" class="page-section">
+            <h1 class="section-main-title">Environmental Analysis | 環境分析</h1>
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>01. 全台各地區109~113失業與就業人數區域圖</h2>
+                    <p>此區域圖（面積圖）以上下對稱的方式，直觀呈現了五年間全台各縣市的勞動力規模。上半部代表失業人數，下半部代表就業人數。</p>
+                    <p><strong>圖表分析：</strong>可以明顯看出新北市、台中市、高雄市等大都會區的勞動人口基數龐大。透過觀察不同年份的顏色堆疊，能了解各縣市在疫情前後至復甦期間，整體就業與失業市場的縮放變化。</p>
+                </div>
+                <div class="custom-legend area-legend">
+                    <span class="legend-item"><span class="color-box area-109"></span>109年</span>
+                    <span class="legend-item"><span class="color-box area-110"></span>110年</span>
+                    <span class="legend-item"><span class="color-box area-111"></span>111年</span>
+                    <span class="legend-item"><span class="color-box area-112"></span>112年</span>
+                    <span class="legend-item"><span class="color-box area-113"></span>113年</span>
+                </div>
+                <div class="image-container">
+                    <img src="全台各地區109~113失業與就業人數區域圖改.png" alt="全台各地區109~113失業與就業人數區域圖">
+                </div>
+            </section>
+
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>02. 高教育程度與就業率的相關性</h2>
+                    <p>這張散佈圖探討了「高學歷是否保證高就業率？」。圖表趨勢線顯示高學率不一定與高就業率相關，意味著勞動力市場越趨向高端化，整體就業率也不會立即面臨摩擦性失業的壓力。</p>
+                    <p><strong>圖表分析：</strong><br>
+                    1. <strong>臺北現象 (上方離群值)：</strong>高端人才的孤島效應，人才密度極高，但也因競爭白熱化拉長了求職等待期。<br>
+                    2. <strong>新竹效率 (右側亮點)：</strong>將高學歷成功轉化為實際就業動能，證明了「產業屬性（科技業）」比單純的學歷數量更能決定就業率。</p>
+                </div>
+                <div class="custom-legend scatter-legend">
+                    <span class="legend-item"><span class="color-box sc-109"></span>109年</span>
+                    <span class="legend-item"><span class="color-box sc-110"></span>110年</span>
+                    <span class="legend-item"><span class="color-box sc-111"></span>111年</span>
+                    <span class="legend-item"><span class="color-box sc-112"></span>112年</span>
+                    <span class="legend-item"><span class="color-box sc-113"></span>113年</span>
+                </div>
+                <div class="image-container">
+                    <img src="高教育程度與就業率的相關性改.jpg" alt="高教育程度與就業率的相關性">
+                </div>
+            </section>
+
+            <section class="analysis-section">
+                <div class="text-content">
+                    <h2>03. 職場競爭密集度（內捲指數）分析</h2>
+                    <p>此氣泡圖進一步解析了「職場內捲」的真正成因。X軸為「高端人才競爭指標」，Y軸為「就業者高學歷化程度」，而氣泡大小代表該地區的「公司總數（產業胃納量）」。</p>
+                    <p><strong>圖表分析：</strong>趨勢線的下彎打破了直覺。像臺北市（左上角）雖然高學歷者極多，但因為公司基數大，單一企業的競爭壓力反而相對被稀釋。真正的「內捲」發生在某些產業胃納量跟不上高學歷成長速度的地區，導致求職門檻變得異常嚴苛。</p>
+                </div>
+                <div class="custom-legend bubble-legend">
+                    <span class="legend-item"><span class="bubble-box"></span>氣泡大小：平均總計家數 (公司數量)</span>
+                    <span class="legend-item">X軸：高端人才競爭指標 (人/家)</span>
+                    <span class="legend-item">Y軸：就業者高學歷化程度 (%)</span>
+                </div>
+                <div class="image-container">
+                    <img src="職場競爭密集度（內捲指數）分析改.png" alt="職場競爭密集度（內捲指數）分析">
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 資料視覺化網頁展示 | 以上資料圖表皆使用Tableau繪製</p>
+    </footer>
+
+</body>
+</html>
